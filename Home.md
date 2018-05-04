@@ -2,10 +2,12 @@
 Mobile Applications Development
 Project 2018
 -------------------------------
+**Main Page**
 
-The main page of this app displays the current weather conditions for a specific location provided by the user.
-If no location is set the page should default to Galway, Ireland.
+The main page of this app views the current weather for a user specified location.
+When the app is ran for the first time the location should default to Galway, Ireland.
+The weather info is pulled with JSON data from openweatherapi.com
 
-Below the weather conditions there is a button to navigate to a 5 day forecast page which uses the geolocation of the device being used and displays a 5 day / 3 hour forecast for the location of the device and the latitude and longitude of the device.
+Below the weather details there is an input form for the user to specify the location, this pulls new data from the same api source.
 
-On this page there is also an input form which allows the user to specify the city and country they wish to view the current weather for.
+At the bottom of this page there is a button to navigate to a 5 Hour / 3 Day forecast page.
